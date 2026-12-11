@@ -1,10 +1,11 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "claude-wrapped",
       "dependencies": {
-        "@opentui/core": "^0.1.60",
+        "@opentui/core": "0.1.60",
       },
       "devDependencies": {
         "@cloudflare/workers-types": "^4.20251213.0",
